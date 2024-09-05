@@ -8,7 +8,11 @@
 
 ![Діаграма без назви](https://github.com/user-attachments/assets/782aa11b-74aa-4e97-a1a7-fa9be20fbfef)
 
-Position
+- Private variable position saves current Tile position on canvas
+- Public property Name saves name of the Tile which will be displayed on the top-left corner of the Tile
+- Private list components saves all UI elements used for creating a Tile wich will be a composition of the latter.
+- Private variable dimentions stores the dimentions (in number of occupied tiles) of the Tile
+
 
 # **Tile CRUD operations**
 
