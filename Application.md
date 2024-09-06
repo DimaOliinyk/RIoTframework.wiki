@@ -30,12 +30,13 @@
 
 ### **Tiles hierarchy**
 
-![Діаграма без назви](https://github.com/user-attachments/assets/782aa11b-74aa-4e97-a1a7-fa9be20fbfef)
+![Діаграма без назви](https://github.com/user-attachments/assets/6f705b3e-18bc-4a6b-abbe-46a1bd2f0c60)
 
 - Private variable **position** saves current Tile position on canvas
 - Public property **Name** saves name of the Tile which will be displayed on the top-left corner of the Tile
-- Private list **components** saves all UI elements used for creating a Tile wich will be a composition of the latter.
-- Private variable **dimentions** stores the dimentions (in number of occupied tiles) of the Tile
+- Private list **components** saves all UI elements used for creating a Tile which will be a composition of the latter.
+- Private variable **dimensions** stores the dimensions (in number of occupied tiles) of the Tile
+- Public property **Id** gives a unique identifier for saving/loading UI elements
 
 
 ### **Tile CRUD operations**
