@@ -6,7 +6,7 @@
 ![Новий проєкт (1)](https://github.com/user-attachments/assets/9ad9f5f4-c236-4c94-bea1-5373b3358e44)
 
 
-### **Crud popup menus**
+### **CRUD popup menus**
 
 - Adding tiles elements with a list of available items
 - Displaying properties of existing tile with ability to change and save them or deleting
