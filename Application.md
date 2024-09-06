@@ -13,8 +13,9 @@
 
 ![Новий проєкт(2)](https://github.com/user-attachments/assets/4384dd2c-1836-4aeb-bcf8-27e5d69079b6)
 
+# **Classes and their behaviour**
 
-# **Dynamic UI element creation in detail**
+### **Tiles hierarchy**
 
 ![Діаграма без назви](https://github.com/user-attachments/assets/782aa11b-74aa-4e97-a1a7-fa9be20fbfef)
 
@@ -24,7 +25,7 @@
 - Private variable **dimentions** stores the dimentions (in number of occupied tiles) of the Tile
 
 
-# **Tile CRUD operations**
+### **Tile CRUD operations**
 
 ![Діаграма без назви2 drawio](https://github.com/user-attachments/assets/515534ff-2c01-472d-89cd-6f760615a71f)
 
