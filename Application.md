@@ -15,6 +15,19 @@
 
 # **Classes and their behaviour**
 
+### **List of classses**
+1) **Tile** - an abstract UI element which supports CRUD operations and enables 
+
+   1.1) control over an IoT device 
+
+   1.2) or receive and visualize data 
+
+2) **Grid** - responsable for monitoring available space for dynamic UI elements (by storing every UI element position) and checks for overlaping
+
+3) **Interpreter** - encodes signals sent to and decodes signals received from an IoT device **also** fowards data 
+
+4) **Tile Factory** - creates specified **Tile** and adds to the grid
+
 ### **Tiles hierarchy**
 
 ![Діаграма без назви](https://github.com/user-attachments/assets/782aa11b-74aa-4e97-a1a7-fa9be20fbfef)
