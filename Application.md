@@ -1,8 +1,18 @@
-# **Approximate view of a project**
+# **Approximate GUI of a project**
+### **Main window**
 * Navigation bar (top, exit to list of files, name, settings, run/stop)
 * UI elements (button (on/off), analog value display, graph)
 
 ![Новий проєкт (1)](https://github.com/user-attachments/assets/9ad9f5f4-c236-4c94-bea1-5373b3358e44)
+
+
+### **Crud popup menus**
+
+- Adding tiles elements with a list of available items
+- Displaying properties of existing tile with ability to change and save them or deleting
+
+![Новий проєкт(2)](https://github.com/user-attachments/assets/4384dd2c-1836-4aeb-bcf8-27e5d69079b6)
+
 
 # **Dynamic UI element creation in detail**
 
