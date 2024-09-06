@@ -28,9 +28,13 @@
 
 4) **Tile Factory** - creates specified **Tile** and adds to the grid
 
+5) **Loader** - saves/loads project
+
+6) **State** - class for determening whether project is running
+
 ### **Tiles hierarchy**
 
-![Діаграма без назви](https://github.com/user-attachments/assets/6f705b3e-18bc-4a6b-abbe-46a1bd2f0c60)
+![Діаграма без назви](https://github.com/user-attachments/assets/1c56786f-bd2f-49bf-973e-3cad18554798)
 
 - Private variable **position** saves current Tile position on canvas
 - Public property **Name** saves name of the Tile which will be displayed on the top-left corner of the Tile
