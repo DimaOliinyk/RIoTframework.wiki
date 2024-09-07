@@ -24,7 +24,7 @@
 
 2) **Grid** - responsable for monitoring available space for dynamic UI elements (by storing every UI element position) and checks for overlaping
 
-3) **Interpreter** - encodes signals sent to and decodes signals received from an IoT device **also** fowards data 
+3) **Interpreter** - encodes signals sent to and decodes signals received from an IoT device **also** fowards data to **Tiles** or SerialPort
 
 4) **Tile Factory** - creates specified **Tile** and adds to the grid
 
