@@ -8,8 +8,8 @@
 
 ### **CRUD popup menus**
 
-- Adding tiles elements with a list of available items
-- Displaying properties of existing tile with ability to change and save them or deleting
+- Adding **Tile** elements with a list of available items
+- Displaying properties of existing **Tile** with ability to change and save them or deleting
 
 ![Новий проєкт(2)](https://github.com/user-attachments/assets/4384dd2c-1836-4aeb-bcf8-27e5d69079b6)
 
