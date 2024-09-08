@@ -13,6 +13,10 @@
 
 ![Новий проєкт(2)](https://github.com/user-attachments/assets/4384dd2c-1836-4aeb-bcf8-27e5d69079b6)
 
+### **Project creation/selection view**
+
+![Новий проєкт](https://github.com/user-attachments/assets/f0eb2dbe-0492-427b-8be4-223a4e6fe1f8)
+
 # **Classes and their behaviour**
 
 ### **List of classses**
