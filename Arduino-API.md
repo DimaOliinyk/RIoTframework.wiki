@@ -15,7 +15,7 @@
         int Riot.analogRead(pin);
 
 **Example**
-#include <WiFi.h>
+`#include <WiFi.h>
 #include <ArduinoJson.h>
 #include "Hashtable.h"
 
@@ -167,5 +167,5 @@ void loop()
     client.stop();
     Serial.println("Client Disconnected.");
   }
-}
+}`
 
