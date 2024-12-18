@@ -119,7 +119,7 @@ https://learn.microsoft.com/en-us/dotnet/maui/user-interface/layouts/grid?view=n
 Перетворення відбувається лінійною інтерполяцією та перетворенням у відповідний тип значення.
 
 ## Дії застосунку при зміні стану 
-### Джерела 
+### Джерела:
 
 https://learn.microsoft.com/en-us/dotnet/maui/fundamentals/app-lifecycle?view=net-maui-9.0
 
